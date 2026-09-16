@@ -1,3 +1,5 @@
+Archived: Use [connect-foundation](https://github.com/pbrpc/connect-foundation)
+
 # grpc-foundation
 
 A gRPC service needs the same things settled before it answers its first
